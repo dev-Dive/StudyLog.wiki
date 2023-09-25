@@ -11,6 +11,11 @@
 
 <h1>문서</h1>
 <details>
+<summary>🚴🏻‍♂️ 스프린트</summary>
+  <ul>
+   <li><a href="https://github.com/dev-Dive/StudyLog/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B83
+">스프린트 3</a></li>
+  </ul>
   <summary>📝 회의록</summary>
   <ul>
    <li><a href="https://github.com/dev-Dive/StudyLog/wiki/2023-09-11">2023/09/11</a></li>
