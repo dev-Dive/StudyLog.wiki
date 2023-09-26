@@ -20,10 +20,10 @@
  <details>
   <summary>📝 회의록</summary>
   <ul>
-   <li><a href="https://github.com/dev-Dive/StudyLog/wiki/2023-09-11">2023/09/11</a></li>
-   <li><a href="https://github.com/dev-Dive/StudyLog/wiki/2023-09-13">2023/09/13</a></li>
-   <li><a href="https://github.com/dev-Dive/StudyLog/wiki/2023-09-18">2023/09/18</a></li>
-   <li><a href="https://github.com/dev-Dive/StudyLog/wiki/2023-09-24">2023/09/24</a></li>
-   <li><a href="https://github.com/dev-Dive/StudyLog/wiki/2023-09-25">2023/09/25</a></li>
+    <li><a href="https://github.com/dev-Dive/StudyLog/wiki/2023-09-25">2023/09/25</a></li>
+    <li><a href="https://github.com/dev-Dive/StudyLog/wiki/2023-09-24">2023/09/24</a></li>
+    <li><a href="https://github.com/dev-Dive/StudyLog/wiki/2023-09-18">2023/09/18</a></li>
+    <li><a href="https://github.com/dev-Dive/StudyLog/wiki/2023-09-13">2023/09/13</a></li>
+    <li><a href="https://github.com/dev-Dive/StudyLog/wiki/2023-09-11">2023/09/11</a></li>
   </ul>
 </details>
