@@ -31,6 +31,7 @@
  <details>
   <summary>🌞 데일리 스크럼</summary>
      <ul>
+       <li><a href="https://github.com/dev-Dive/StudyLog/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-09-28">2023/09/28</a></li>
        <li><a href="https://github.com/dev-Dive/StudyLog/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-09-27">2023/09/27</a></li>
      </ul>
  </details>
