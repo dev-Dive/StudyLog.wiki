@@ -20,6 +20,7 @@
  <details>
   <summary>📝 회의록</summary>
   <ul>
+    <li><a href="https://github.com/dev-Dive/StudyLog/wiki/2023-10-15">2023/10/15</a></li>
     <li><a href="https://github.com/dev-Dive/StudyLog/wiki/2023-10-13">2023/10/13</a></li>
     <li><a href="https://github.com/dev-Dive/StudyLog/wiki/2023-10-09">2023/10/09</a></li>
     <li><a href="https://github.com/dev-Dive/StudyLog/wiki/2023-10-08">2023/10/08</a></li>
