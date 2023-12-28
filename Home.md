@@ -1,8 +1,8 @@
 ## 🍀 dev-Dive 팀원 소개
-|                   Backend                    |                      Backend                       |                     Backend                      |                   Frontend                    |                   Frontend                    |
-| :------------------------------------------: | :------------------------------------------------: | :----------------------------------------------: | :------------------------------------------: | :------------------------------------------: |
+|                   Backend                    |                      Backend                       |                     Backend                      |                   Frontend                    |
+| :------------------------------------------: | :------------------------------------------------: | :----------------------------------------------: | :------------------------------------------: |
 | <img src="https://archeage.xlgames.com/board/attachments/8a948b867a8398aa017aa4f8e31e0058" width="200"/> | ![](https://github.com/kang-seongbeom.png?size=120) | ![](https://github.com/acisliver.png?size=120) | ![](https://github.com/y00eunji.png?size=120) | ![](https://github.com/OrangeChick.png?size=120) 
-|  [후니(고지훈)](https://github.com/rhwlgns4386)  |  [루크(강성범)](https://github.com/kang-seongbeom)  |  [실버(고대은)](https://github.com/acisliver)  |  [코코(유은지)](https://github.com/y00eunji)  |  [쥬니(박지윤)](https://github.com/OrangeChick)  |
+|  [후니(고지훈)](https://github.com/rhwlgns4386)  |  [루크(강성범)](https://github.com/kang-seongbeom)  |  [실버(고대은)](https://github.com/acisliver)  |  [코코(유은지)](https://github.com/y00eunji)  | 
 
 ## 🧸 팀룰
 1. 분업 말고 **협업** 하기
